@@ -1,4 +1,4 @@
-# JavaScript Internship - Week 1
+# JavaScript Internship - Week 1 (COMPLETED)
 
 This repository contains my Week 1 web development internship tasks.
 
