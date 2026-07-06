@@ -35,3 +35,5 @@ Fetched data from JSONPlaceholder API using async/await, try/catch, and Promise.
 ## Author
 
 Hamza Akhtar
+
+Repository created for internship submission.
